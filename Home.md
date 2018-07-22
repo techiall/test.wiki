@@ -1,5 +1,7 @@
 Welcome to the test wiki!
 
+wiki is for testing only
+
 ## Hexo
 
 - [VScode 写 avr 代码](vscode_icc7avr)
